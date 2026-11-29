@@ -21,12 +21,9 @@ async def cqrs(req, auth):
 
 
 def set_new_word(auth):
-    word: str = random.choice(
-        tuple(
-            x["lemma"]
-            for x in db.app.query(
-                "SELECT lemma FROM ngsl WHERE LENGTH(lemma) BETWEEN 4 AND 6"
-            )
+    word: str = str(
+        db.app.item(
+            "SELECT lemma FROM ngsl WHERE LENGTH(lemma) BETWEEN 4 AND 6 ORDER BY RANDOM() LIMIT 1"
         )
     )
 
