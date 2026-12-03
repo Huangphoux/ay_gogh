@@ -42,34 +42,48 @@ def set_new_word(auth):
 
 
 def color_row(guess: str, target: str, is_submitted: int = 1) -> list[FT]:
-    row: list[FT] = []
-
     length = len(target)
 
     for i in range(length):
-        color: str = "gray"  # not in target
-
         try:
-            if guess[i] == target[i]:
-                color = "lime"  # in target, correct position
-            elif guess[i] in target:
-                color = "yellow"  # in target, wrong position
-            # else:
-            #   color = "gray"
-
-            row.append(
-                Td(
-                    style=f"background-color: {color}; color: light-dark(var(--text),var(--bg));"
-                    if is_submitted
-                    else ""
-                )(guess[i])
-            )
+            guess[i]
         except IndexError:
-            row.append(
-                Td(style=f"background-color: {color};" if is_submitted else "")("")
-            )
+            guess = guess + " "
+    # ljust return the string if width < len(str)
+    # f"{guess: <{width}} just doesn't fucking pad at all
 
-    return row
+    misplaced: list[str] = []
+    colors: list[str] = ["" for x in target]
+
+    # https://www.reddit.com/r/wordle/comments/133akp0/comment/ji9t7qc/
+    for i in range(length):
+        if guess[i] == target[i]:
+            colors[i] = "lime"
+        else:
+            misplaced.append(target[i])
+
+    for i in range(length):
+        if colors[i] == "lime":
+            continue
+
+        if guess[i] in misplaced:
+            misplaced.remove(guess[i])
+            colors[i] = "yellow"
+        else:
+            colors[i] = "grey"
+
+    rows: list[FT] = []
+
+    for i in range(length):
+        rows.append(
+            Td(
+                style=f"background-color: {colors[i]}; color: light-dark(var(--text),var(--bg));"
+                if is_submitted
+                else ""
+            )(guess[i])
+        )
+
+    return rows
 
 
 def wordle_main(auth):
