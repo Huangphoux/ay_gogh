@@ -1,7 +1,7 @@
 #set heading(level: 3)
 
 #pagebreak()
-= Popup
+= Trang trò chơi đoán từ
 - *Giao diện*:
 
 #figure(

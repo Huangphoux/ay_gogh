@@ -1,7 +1,7 @@
 #set heading(level: 3)
 
 #pagebreak()
-= Popup
+= Trang các tính năng trò chơi hoá
 - *Giao diện*:
 
 #figure(
