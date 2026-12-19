@@ -2,7 +2,7 @@
 = Trò chơi
 
 #figure(
-  image("/out/docs/DA2_bao_cao/300_phan_tich_thiet_ke/use_case/Trò chơi.png", height: 25%),
+  image("/out/docs/DA2_bao_cao/300_phan_tich_thiet_ke/use_case/Trò chơi.png", height: 15%),
   caption: [Sơ đồ Use Case Trò chơi],
 )
 

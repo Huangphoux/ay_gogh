@@ -3,7 +3,7 @@ left to right direction
 
 actor "Người dùng" as user
 
-rectangle "Thu thập từ vựng" {
+rectangle "Tìm kiếm trong văn bản" {
 	usecase "Tìm từ trong các bài đọc" as UC_FindWordInChapters
 }
 

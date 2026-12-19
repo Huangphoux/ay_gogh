@@ -3,7 +3,7 @@ left to right direction
 
 actor "Người dùng" as user
 
-rectangle "Thu thập từ vựng" {
+rectangle "Tính năng trò chơi hoá" {
 	usecase "Nhắc nhở các chương đang đọc dở dang" as UC_IncompleteChapters
 	usecase "Nhắc nhở các từ đang cần được ôn tập vào ngày đó" as UC_DueWords
 	usecase "Chuỗi ngày đọc liên tục" as UC_ReadingStreak
