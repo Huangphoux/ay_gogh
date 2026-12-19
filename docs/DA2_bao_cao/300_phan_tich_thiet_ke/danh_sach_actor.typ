@@ -1,5 +1,5 @@
-#let thanh_phan =(
-  (actor:"User", y_nghia:"Người dùng"),
+#let thanh_phan = (
+  (actor: "User", y_nghia: "Người dùng"),
 )
 
 #figure(
@@ -11,5 +11,5 @@
       (str(i + 1), [#item.actor], [#item.y_nghia])
     },
   ),
-  caption: [Bảng mô tả các bảng dữ liệu của hệ thống],
+  caption: [Bảng danh sách các actor],
 )
