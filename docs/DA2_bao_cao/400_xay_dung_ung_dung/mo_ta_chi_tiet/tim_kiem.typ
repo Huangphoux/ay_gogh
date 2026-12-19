@@ -5,7 +5,7 @@
 - *Giao diện*:
 
 #figure(
-  image("../images/read.search.png", height: 50%),
+  image("../images/read.search.png", height: 45%),
   caption: [Trang tìm từ trong các bài đọc],
 )
 
@@ -32,7 +32,7 @@
   ),
   (
     ten: "Bảng kết quả tìm từ",
-    kieu: "Heading 1",
+    kieu: "Table",
     rang_buoc: "",
     y_nghia: "Hiện kết quả tìm từ cho người dùng",
   ),
