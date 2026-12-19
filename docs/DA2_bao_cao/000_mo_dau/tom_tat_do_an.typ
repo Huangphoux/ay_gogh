@@ -8,10 +8,10 @@ Phần cuối cùng của đồ án là trình bày kết quả đã thực hi�
 
 - *Chương 1 - Giới thiệu đề tài*: Trình bày lý do chọn đề tài, mục tiêu, phạm vi, đối tượng sử dụng và phương pháp thực hiện đồ án.
 
-- *Chương 2 - Cơ sở lý thuyết*: Trình bày tổng quan về các nghiên cứu liên quan, đồng thời giới thiệu các kiến thức nền tảng và công nghệ mới được áp dụng trong dự án
+- *Chương 2 - Kiến thức nền tảng*: Trình bày tổng quan về các nghiên cứu liên quan, đồng thời giới thiệu các kiến thức nền tảng và công nghệ mới được áp dụng trong dự án
 
 - *Chương 3 - Phân tích và thiết kế hệ thống*: Đặc tả các yêu cầu chức năng và phi chức năng; mô hình hóa hệ thống thông qua các sơ đồ Use Case, sơ đồ lớp, sơ đồ tuần tự và thiết kế cơ sở dữ liệu.
 
-- *Chương 4 - Xây dựng trang web*: Trình bày giao diện trang web thực tế và kết quả hiện thực các chức năng chính.
+- *Chương 4 - Xây dựng ứng dụng*: Trình bày giao diện trang web thực tế và kết quả hiện thực các chức năng chính.
 
 - *Chương 5 - Kết luận*: Tổng kết lại những kết quả đã đạt được so với mục tiêu ban đầu, nhìn nhận các hạn chế còn tồn tại và đề xuất hướng phát triển nâng cấp sản phẩm trong tương lai.
