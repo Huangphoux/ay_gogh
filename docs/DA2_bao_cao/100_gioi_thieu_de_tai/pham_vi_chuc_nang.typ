@@ -19,5 +19,5 @@
 - *Các tính năng trò chơi hoá*:
   - *Áp dụng hiệu ứng Zeigarnik*: nhắc nhở người dùng về các chương đang đọc dở dang, các từ đang cần được ôn tập vào ngày đó.
   - *Chuỗi ngày đọc liên tục*: động viên tinh thần người dùng cố gắng đọc sách mỗi ngày bằng cách ghi lại số ngày người dùng liên tục đọc sách không nghỉ ngày nào.
-  - *Huy hiệu tán dương*: nhằm khích lệ tin thần đọc hẳng ngày của người dùng, đánh dấu các cột mốc quan trọng bằng các huy hiệu, như đọc được 30 trên 60 chương, hoặc thu thập được 100 từ.
+  - *Huy hiệu tán dương*: nhằm khích lệ tinh thần đọc hẳng ngày của người dùng, đánh dấu các cột mốc quan trọng bằng các huy hiệu, như đọc được 30 trên 60 chương, hoặc thu thập được 100 từ.
 - *Tìm từ trong các bài đọc*: người dùng có thể tìm các từ mà bản thân chưa nắm vững để thu thập vào từ điển của bản thân.
