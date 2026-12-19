@@ -5,6 +5,6 @@
 - Tiếp cận và ứng dụng các công nghệ hiện đại vào dự án thực tế. Đồ án giúp nhóm làm chủ các công nghệ tiên tiến như ngôn ngữ Python, framework giao diện Datastar, framework máy chủ StarHTML, cơ sở dữ liệu SQLite, cùng việc tích hợp thuật toán máy học FSRS vào việc lên lịch học tập - mở ra tư duy phát triển các ứng dụng thông minh và có tính thực tiễn cao.
 
 #link("https://github.com/Huangphoux/ay_gogh")[
-  Đường dẫn đến kho lữu trữ mã nguồn trên GitHub của Ay Gogh!
+  Đường dẫn đến kho lưu trữ mã nguồn trên GitHub của Ay Gogh!
 ]
 
