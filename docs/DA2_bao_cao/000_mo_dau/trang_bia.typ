@@ -17,9 +17,8 @@
 
     #text(size: 16pt, weight: "bold")[
       ĐỒ ÁN 2 \
-      PHÁT TRIỂN TRANG WEB HỖ TRỢ ĐỌC SÁCH \
-      VÀ GHI NHỚ TỪ VỰNG TIẾNG ANH \
-      BẰNG CÁC THUẬT TOÁN MÁY HỌC]
+      PHÁT TRIỂN TRANG WEB HỖ TRỢ ĐỌC \
+      VÀ GHI NHỚ TỪ VỰNG TIẾNG ANH BẰNG AI]
 
     #v(1fr)
 
